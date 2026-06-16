@@ -1,0 +1,104 @@
+/* ============================================================
+   BEST Embroidery Designs — Formal Professional Styles
+   Display : Cormorant Garamond  (refined luxury serif)
+   Body    : Inter               (clean, professional sans)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ── CSS Variables ───────────────────────────────────────── */
+:root {
+  --font-display : 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif;
+  --font-body    : 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ── Reset ───────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── Body ────────────────────────────────────────────────── */
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.65;
+  background: #faf8f5;
+  color: #1c1c1c;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── All elements — Inter ────────────────────────────────── */
+button, input, textarea, select,
+p, span, a, li, label, td, th {
+  font-family: var(--font-body);
+}
+
+/* ── h1–h4 — Cormorant Garamond ──────────────────────────── */
+h1, h2, h3, h4,
+.MuiTypography-h1,
+.MuiTypography-h2,
+.MuiTypography-h3,
+.MuiTypography-h4 {
+  font-family: var(--font-display) !important;
+  letter-spacing: 0.02em;
+}
+
+/* ── MUI overrides — Inter everywhere ────────────────────── */
+.MuiTypography-root,
+.MuiButton-root,
+.MuiInputBase-root,
+.MuiMenuItem-root,
+.MuiTab-root,
+.MuiChip-root,
+.MuiChip-label,
+.MuiTableCell-root,
+.MuiAlert-root,
+.MuiTooltip-tooltip,
+.MuiFormLabel-root,
+.MuiFormHelperText-root,
+.MuiSelect-root,
+.MuiStepLabel-label,
+.MuiListItemText-primary,
+.MuiListItemText-secondary,
+.MuiDialogTitle-root,
+.MuiDialogContent-root,
+.MuiAccordionSummary-content {
+  font-family: var(--font-body) !important;
+}
+
+/* ── Links ───────────────────────────────────────────────── */
+a { text-decoration: none; color: inherit; }
+
+/* ── Scrollbar ───────────────────────────────────────────── */
+::-webkit-scrollbar       { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #f0ebe4; }
+::-webkit-scrollbar-thumb { background: #4a0020; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #c2185b; }
+
+/* ── Selection ───────────────────────────────────────────── */
+::selection { background: #fce4ec; color: #4a0020; }
+
+/* ── MUI Button — formal ─────────────────────────────────── */
+.MuiButton-root {
+  font-family: var(--font-body) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em !important;
+  border-radius: 3px !important;
+}
+
+/* ── Inputs ──────────────────────────────────────────────── */
+.MuiOutlinedInput-root { border-radius: 3px !important; }
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline { border-color: #c2185b !important; }
+
+/* ── Chips ───────────────────────────────────────────────── */
+.MuiChip-root { border-radius: 3px !important; font-weight: 600 !important; }
+
+/* ── Stepper ─────────────────────────────────────────────── */
+.MuiStepIcon-root.Mui-active    { color: #c2185b !important; }
+.MuiStepIcon-root.Mui-completed { color: #c2185b !important; }
+
+/* ── Accordion ───────────────────────────────────────────── */
+.MuiAccordion-root { border-radius: 4px !important; }
+.MuiAccordion-root::before { display: none !important; }
